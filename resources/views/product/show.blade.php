@@ -20,6 +20,10 @@
 
                     <p class="card-text">
                         {{ $viewData["product"]["description"] }}
+
+                        <p class="card-text">
+                        Price: ${{ $viewData["product"]["price"] }}
+                    </p>
                     </p>
                 </div>
             </div>
